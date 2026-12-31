@@ -1,13 +1,32 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
 	<types>
-		<members>ExternalProduct__c.ExternalId__c</members>
-		<members>ExternalProduct__c.Price__c</members>
-		<name>CustomField</name>
+		<members>ExternalCharacter__c</members>
+		<members>ExternalProduct__c</members>
+		<members>Food_Inspection__c</members>
+		<name>CustomObject</name>
 	</types>
 	<types>
+		<members>ExternalCharacter__c</members>
 		<members>ExternalProduct__c</members>
-		<name>CustomObject</name>
+		<members>Food_Inspection__c</members>
+		<name>CustomTab</name>
+	</types>
+	<types>
+		<members>ChicagoOpenData</members>
+		<members>DummyJSON</members>
+		<members>RickMortyAPI</members>
+		<name>ExternalCredential</name>
+	</types>
+	<types>
+		<members>ChicagoOpenData</members>
+		<members>DummyAPI</members>
+		<members>RickMortyAPI</members>
+		<name>NamedCredential</name>
+	</types>
+	<types>
+		<members>Admin</members>
+		<name>Profile</name>
 	</types>
 	<version>68.0</version>
 </Package>
