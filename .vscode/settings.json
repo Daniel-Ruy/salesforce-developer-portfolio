@@ -1,4 +1,8 @@
 {
+  "apexPMD.runOnFileOpen": false,
+  "apexPMD.runOnFileSave": false,
+  "apexPMD.runOnFileChange": false,
+  "errorLens.enabledDiagnosticLevels": ["error"],
   "search.exclude": {
     "**/node_modules": true,
     "**/bower_components": true,
